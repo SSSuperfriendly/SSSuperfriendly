@@ -1,13 +1,13 @@
 <div align="center">
-  <h1>Hi 👋, I'm Chen Kunpeng</h1>
+  <h1>Hi 👋, I'm Kunpeng Chen</h1>
   <img src="https://komarev.com/ghpvc/?username=SSSuperfriendly&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
 
 <br/>
 
-- 🔭 I’m currently working on **AI Systems, Neural architecture design**.
+- 🔭 I’m currently working on **Spatial Intelligence and Multimodal Generative AI**.
 - 🏫 I’m a student at **Guohao College, Tongji University**.
-- 💬 Ask me about **Multi-agent Systems or AI for Sustainability**.
+- 💬 Ask me about **Spatial Intelligence or AI for Sustainability**.
 - 📫 How to reach me: [chenkunpeng@tongji.edu.cn]
 - 🏠 Know more at my personal website: [https://sssuperfriendly.github.io](https://sssuperfriendly.github.io)
 
